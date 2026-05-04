@@ -1,5 +1,5 @@
 name: habit_tracker
-description: "A new Flutter project."
+description: "A simple habit tracker app that helps users add, complete, and remove daily habits with a clean Material UI."
 publish_to: 'none'
 version: 0.1.0+1
 
